@@ -8,11 +8,9 @@ Kotlin, Jetpack Compose + Material 3 (dynamic color, edge-to-edge), MVVM, Room (
 
 ## Building
 
-This environment has no Android SDK / Gradle installed, so the project has not been compiled here. To build:
+`./gradlew assembleDebug` (JDK 17), or open the project root in Android Studio.
 
-1. Open the project root in Android Studio (Koala+) — it will generate the Gradle wrapper jar and sync automatically.
-   - Or from a machine with Gradle installed: `gradle wrapper --gradle-version 8.10.2`, then `./gradlew assembleDebug`.
-2. Minimum SDK 26, target/compile SDK 35.
+Minimum SDK 26, target/compile SDK 35.
 
 ## Project layout
 
