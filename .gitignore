@@ -9,7 +9,6 @@
 .cxx
 local.properties
 app/build/
-app/schemas/
 
 keystore.properties
 *.jks
